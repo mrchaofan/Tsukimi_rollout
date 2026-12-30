@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e9e8e6"><title>回眸 · 反身女鬼</title>
+<style>@STYLE@</style>
+</head><body>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 42 46" aria-hidden="true"><path fill="#a67841" stroke="none" d="M27 7a16.2 16.2 0 1 0 11.6 21.1A18.1 18.1 0 1 1 27 7Z"/><path stroke="none" fill="#a67841" d="M32 5c.4 6 1.3 7.1 6 8-4.7.6-5.6 2-6 8-.6-6-1.5-7.4-6-8 4.5-.9 5.4-2 6-8Z"/></svg>
+  <h1>回眸</h1><span>反身女鬼</span>
+ </div>
+ <nav>
+ <button id="toggle" aria-expanded="false" aria-label="显示设置" title="显示设置"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg></button>
+ <button id="compare" aria-pressed="false" title="切换原图对照"><svg viewBox="0 0 24 24"><path d="M12 3v18M9 5H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h5m6 0h5a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-5"/></svg><span>原图对照</span></button>
+ <button id="reset" title="复位（R）" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 1.1 6.4"/></svg><span>复位</span></button>
+ <button id="expand" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+ </nav>
+</header>
+<main>
+ <section id="stage"><canvas id="model" tabindex="0" aria-label="三维角色。拖动旋转，滚轮缩放，右键平移。"></canvas>
+ <div id="status" role="status"><i></i><span>载入角色中</span></div></section>
+ <section id="reference" aria-label="同尺度参考图"><canvas id="source"></canvas></section>
+</main>
+<aside id="settings">
+ <h2>表面</h2>
+ <div class="switch" id="material"><button aria-pressed="true" data-mode="color"><i class="swatch"></i>材质</button><button data-mode="clay" aria-pressed="false"><i class="swatch clay"></i>灰模</button></div>
+ <h2>可见图层</h2>
+ <div class="layers">
+  <button id="hair" aria-pressed="true">头发与发夹<i></i></button>
+  <button id="brows" aria-pressed="true">眉毛与睫毛<i></i></button>
+ </div>
+ <div class="meter"><svg viewBox="-27 -27 54 54"><circle r="22" stroke-width=".85"/><path d="M0-25v6M0 25v-6M25 0h-6M-25 0h6" stroke-width="1"/><g id="arrow"><path d="M0-16 4 2 0 0-4 2Z" stroke="none" fill="#96662e"/><circle r="2" fill="#96662e" stroke="none"/></g></svg>
+ <div><div>方位 <b id="yaw">0°</b></div><div>俯仰 <b id="pitch">0°</b></div></div></div>
+</aside>
+<div class="zoom"><button id="closer" title="放大" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button><button id="farther" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div>
+<footer>
+ <div class="strip">
+ <div class="switch" id="views" aria-label="机位"><button data-angle="0" aria-pressed="true">正面</button><button data-angle="40" aria-pressed="false">斜侧</button><button data-angle="90" aria-pressed="false">侧面</button><button data-angle="180" aria-pressed="false">背面</button></div>
+ <div class="switch" id="frame" aria-label="景别"><button data-view="full" aria-pressed="true">全身</button><button data-view="torso" aria-pressed="false">半身</button><button data-view="face" aria-pressed="false">面部</button></div>
+ </div>
+ <div class="hint"><span class="desktop">拖动旋转　·　滚轮缩放　·　右键平移</span><span class="touch">单指旋转　·　双指缩放或平移</span></div>
+</footer>
+<div id="labels"><span>三维模型</span><span id="refname">参考图　正面</span></div>
+<noscript>请启用 JavaScript 以查看三维模型。</noscript>
+<script type="application/octet-stream" id="data">@MODEL@</script>
+<script type="application/octet-stream" id="art">@REF@</script>
+<script>@JS@</script>
+<!-- Three.js
+@NOTICE@
+-->
+</body></html>

@@ -1,0 +1,12 @@
+console warning sigmaRadians, 0.06, is too large and will clip, as it requested 30 samples when the maximum is set to 20
+console warning sigmaRadians, 0.06, is too large and will clip, as it requested 30 samples when the maximum is set to 20
+console warning [.WebGL-0x12c00846c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console warning [.WebGL-0x12c00846c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console warning [.WebGL-0x12c00846c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+first 0° 载入角色中
+console warning [.WebGL-0x12c00846c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+face 0° 载入角色中
+side 90° 载入角色中
+clay 90° 载入角色中
+mobile 0° 载入角色中
+panel 0° 载入角色中

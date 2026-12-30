@@ -1,0 +1,44 @@
+00:01.508  blend            | Read blend: "/Users/mi/Desktop/MiMo_fuli/work/P1.blend"
+200 [ 40.5 -36.5  96.8]
+205 [ 39.4 -35.6  97.1]
+210 [ 38.3 -34.4  96.4]
+215 [ 37.1 -32.9  91.6]
+220 [ 35.8 -30.9  48.7]
+225 [ 34.7 -28.7  46.1]
+230 [ 33.4 -26.5  44. ]
+235 [ 32.4 -24.6  42.7]
+240 [ 31.7 -22.7  39.5]
+245 [ 32.6 -21.4  37.6]
+250 [ 35.3 -21.7  35.7]
+255 [ 40.  -23.4  33.7]
+260 [ 47.  -24.5  30.1]
+265 [ 54.3 -26.8  28.4]
+270 [ 59.5 -28.5  25.9]
+275 [ 59.8 -29.8  25.3]
+280 [ 58.8 -30.9  27.4]
+285 [ 56.  -31.1  30.2]
+290 [ 52.7 -30.8  33.2]
+295 [ 48.4 -14.9  35.6]
+300 [43.5 11.7 38.1]
+dict_keys(['上衣 · 斜纹呢', '水手领 · 双道象牙织带', '水手领 · 明缉线', '领座 · 内衬', '领巾 · 揽褶左', '领巾 · 燕尾左', '领巾 · 揽褶右', '领巾 · 燕尾右', '领巾 · 卷结'])
+exposed -1 214 73.5 -36.5 36.5
+exposed -1 216 72.5 -36.0 36.0
+exposed -1 218 71.5 -35.5 35.5
+exposed -1 220 70.5 -35.0 35.0
+exposed -1 222 69.5 -34.5 34.5
+exposed -1 224 68.5 -34.0 34.0
+exposed -1 226 67.5 -33.5 33.5
+exposed 1 214 73.5 -36.5 36.5
+exposed 1 216 72.5 -36.0 36.0
+exposed 1 218 71.5 -35.5 35.5
+exposed 1 220 70.5 -35.0 35.0
+exposed 1 222 47.0 -34.5 12.0
+exposed 1 224 12.5 -6.0 6.0
+SELF
+[('02 · 眼球 R', 3762), ('02 · 眼球 L', 3762)]
+0 []
+HAIR_CONTACT {'侧分 L · 丝': {'count': 13858, 'miss_count': 0, 'min_mm': 0.5209651353652589}, '侧分 L · 束': {'count': 2704, 'triangle_hits': 0, 'details': []}, '侧分 L · 轻丝': {'count': 3510, 'triangle_hits': 0, 'details': []}, '侧分 R · 丝': {'count': 13858, 'miss_count': 0, 'min_mm': 0.5245922757239896}, '侧分 R · 束': {'count': 2704, 'triangle_hits': 0, 'details': []}, '侧分 R · 轻丝': {'count': 3510, 'triangle_hits': 0, 'details': []}, '内层 L · 丝': {'count': 12432, 'miss_count': 0, 'min_mm': 0.5878517679320794}, '内层 L · 束': {'count': 7104, 'triangle_hits': 0, 'details': []}, '内层 R · 丝': {'count': 12432, 'miss_count': 0, 'min_mm': 0.5879118941720662}, '内层 R · 束': {'count': 7104, 'triangle_hits': 0, 'details': []}, '别耳 L · 丝': {'count': 38532, 'miss_count': 0, 'min_mm': 0.3167591731880748}, '别耳 L · 束': {'count': 5408, 'triangle_hits': 0, 'details': []}, '别耳 R · 丝': {'count': 38532, 'miss_count': 0, 'min_mm': 0.5564183411479462}, '别耳 R · 束': {'count': 5408, 'triangle_hits': 0, 'details': []}, '后发 L · 丝': {'count': 122544, 'miss_count': 0, 'min_mm': 1.9058132638747338}, '后发 L · 束': {'count': 14208, 'triangle_hits': 0, 'details': []}, '后发 R · 丝': {'count': 122544, 'miss_count': 0, 'min_mm': 1.088626915588975}, '后发 R · 束': {'count': 14208, 'triangle_hits': 0, 'details': []}, '月光 · 1 · 嵌金': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 1 · 底片': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 2 · 嵌金': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 2 · 底片': {'count': 348, 'triangle_hits': 0, 'details': []}, '耳鬓 L · 丝': {'count': 3536, 'miss_count': 0, 'min_mm': 0.5166374585883204}, '耳鬓 L · 束': {'count': 1664, 'triangle_hits': 0, 'details': []}, '耳鬓 L · 轻丝': {'count': 2210, 'triangle_hits': 0, 'details': []}, '耳鬓 R · 丝': {'count': 3536, 'miss_count': 0, 'min_mm': 0.51128699851688}, '耳鬓 R · 束': {'count': 1664, 'triangle_hits': 0, 'details': []}, '耳鬓 R · 轻丝': {'count': 2210, 'triangle_hits': 0, 'details': []}, '薄刘海 · 丝': {'count': 7020, 'miss_count': 0, 'min_mm': 0.5180025445952197}, '薄刘海 · 束': {'count': 2080, 'triangle_hits': 0, 'details': []}, '薄刘海 · 轻丝': {'count': 2730, 'triangle_hits': 0, 'details': []}}
+HAIR_VERIFICATION {'seed': 4127096, 'strand_count': {'侧分 L · 丝': 533, '内层 L · 丝': 336, '别耳 R · 丝': 1482, '耳鬓 L · 丝': 136, '侧分 R · 丝': 533, '薄刘海 · 丝': 270, '后发 L · 丝': 3312, '别耳 L · 丝': 1482, '后发 R · 丝': 3312, '内层 R · 丝': 336, '耳鬓 R · 丝': 136}, 'count': 11868, 'points': 388824, 'max_zero_microns': 0.11920928955078125, 'max_root_distance_microns': 0.13041140789482597, 'max_translated_microns': 11.505401134490837, 'max_reset_microns': 0.11920928955078125, 'single_edit_microns': 379.99822998046875, 'after_undo_microns': 0.11920928955078125}
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

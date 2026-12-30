@@ -1,0 +1,157 @@
+{
+  "侧分 L · 丝": {
+    "count": 13858,
+    "miss_count": 0,
+    "min_mm": 0.5209651353652589
+  },
+  "侧分 L · 束": {
+    "count": 2704,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "侧分 L · 轻丝": {
+    "count": 3510,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "侧分 R · 丝": {
+    "count": 13858,
+    "miss_count": 0,
+    "min_mm": 0.5245922757239896
+  },
+  "侧分 R · 束": {
+    "count": 2704,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "侧分 R · 轻丝": {
+    "count": 3510,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "内层 L · 丝": {
+    "count": 12432,
+    "miss_count": 0,
+    "min_mm": 0.5878517679320794
+  },
+  "内层 L · 束": {
+    "count": 7104,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "内层 R · 丝": {
+    "count": 12432,
+    "miss_count": 0,
+    "min_mm": 0.5879118941720662
+  },
+  "内层 R · 束": {
+    "count": 7104,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "别耳 L · 丝": {
+    "count": 38532,
+    "miss_count": 0,
+    "min_mm": 0.4617000126927451
+  },
+  "别耳 L · 束": {
+    "count": 5408,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "别耳 R · 丝": {
+    "count": 38532,
+    "miss_count": 0,
+    "min_mm": 0.5564183411479462
+  },
+  "别耳 R · 束": {
+    "count": 5408,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "后发 L · 丝": {
+    "count": 122544,
+    "miss_count": 0,
+    "min_mm": 1.9058132638747338
+  },
+  "后发 L · 束": {
+    "count": 14208,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "后发 R · 丝": {
+    "count": 122544,
+    "miss_count": 0,
+    "min_mm": 1.088626915588975
+  },
+  "后发 R · 束": {
+    "count": 14208,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "月光 · 1 · 嵌金": {
+    "count": 348,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "月光 · 1 · 底片": {
+    "count": 348,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "月光 · 2 · 嵌金": {
+    "count": 348,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "月光 · 2 · 底片": {
+    "count": 348,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "耳鬓 L · 丝": {
+    "count": 3536,
+    "miss_count": 0,
+    "min_mm": 0.5166374585883204
+  },
+  "耳鬓 L · 束": {
+    "count": 1664,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "耳鬓 L · 轻丝": {
+    "count": 2210,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "耳鬓 R · 丝": {
+    "count": 3536,
+    "miss_count": 0,
+    "min_mm": 0.51128699851688
+  },
+  "耳鬓 R · 束": {
+    "count": 1664,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "耳鬓 R · 轻丝": {
+    "count": 2210,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "薄刘海 · 丝": {
+    "count": 7020,
+    "miss_count": 0,
+    "min_mm": 0.518002397257078
+  },
+  "薄刘海 · 束": {
+    "count": 2080,
+    "triangle_hits": 0,
+    "details": []
+  },
+  "薄刘海 · 轻丝": {
+    "count": 2730,
+    "triangle_hits": 0,
+    "details": []
+  }
+}

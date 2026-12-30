@@ -1,0 +1,29 @@
+{
+ "objects": 95,
+ "triangles": 802884,
+ "size": [
+  0.43492019176483154,
+  0.2781282067298889,
+  1.506643295288086
+ ],
+ "markers": {
+  "02 · 眼球 L": -0.07690546661615372,
+  "02 · 眼球 R": -0.07690546661615372,
+  "Apron • rolled leather · L": 0.11262071132659912,
+  "Apron • rolled leather · R": 0.11262071132659912,
+  "Apron • shadow cord · L": 0.11262068897485733,
+  "Apron • shadow cord · R": 0.11262068897485733,
+  "Backstay • piping · L": -0.0630199983716011,
+  "Backstay • piping · R": -0.0630199983716011,
+  "月牙 · 金线绣": -0.08022914081811905,
+  "领巾 · 卷结": 0.1253890097141266
+ },
+ "images": [
+  "image/jpeg",
+  "image/jpeg"
+ ],
+ "embedded": true,
+ "model_bytes": 16400268,
+ "model_sha256": "c3e4fb57b8e7d0a09007a7ffc997665edb526d273fc9151295d76539d960615f",
+ "html_bytes": 25547631
+}

@@ -1,0 +1,40 @@
+HAIR clip 0 [62.9 68.5]
+HAIR clip 1 [67.9 73.1]
+skull 3242 valid True 0.04291
+发根 · Crown parting 1210 valid True 0.09204
+内层 L · 束 7104 valid True 0.00423
+内层 L · 丝 336 12432 1.192238405779396e-07
+后发 L · 束 14208 valid True 0.00188
+后发 L · 丝 3312 122544 1.1924202686487638e-07
+别耳 L · 束 5408 valid True 0.00082
+别耳 L · 丝 1482 38532 1.666000468656264e-08
+侧分 L · 束 2704 valid True 6e-05
+侧分 L · 轻丝 3510 valid True -0.0001
+侧分 L · 丝 533 13858 1.4901161193847656e-08
+耳鬓 L · 束 1664 valid True 0.00055
+耳鬓 L · 轻丝 2210 valid True 0.00053
+耳鬓 L · 丝 136 3536 1.0536712127723509e-08
+内层 R · 束 7104 valid True 0.00421
+内层 R · 丝 336 12432 1.192238405779396e-07
+后发 R · 束 14208 valid True 0.00189
+后发 R · 丝 3312 122544 1.192238405779396e-07
+别耳 R · 束 5408 valid True 0.00085
+别耳 R · 丝 1482 38532 1.5359765386647212e-08
+侧分 R · 束 2704 valid True 0.00025
+侧分 R · 轻丝 3510 valid True 0.00011
+侧分 R · 丝 533 13858 1.1780402288468106e-08
+耳鬓 R · 束 1664 valid True 0.00057
+耳鬓 R · 轻丝 2210 valid True 0.00057
+耳鬓 R · 丝 136 3536 8.33000234328132e-09
+薄刘海 · 束 2080 valid True -0.00041
+薄刘海 · 轻丝 2600 valid True -0.00069
+薄刘海 · 丝 240 6240 7.458761557769658e-09
+月光 · 1 · 底片 348 valid True 0.0009
+月光 · 1 · 嵌金 348 valid True 0.00105
+月光 · 2 · 底片 348 valid True 0.00087
+月光 · 2 · 嵌金 348 valid True 0.00102
+HAIR_CONTACT {'侧分 L · 丝': {'count': 13858, 'miss_count': 0, 'min_mm': 0.5209651353652589}, '侧分 L · 束': {'count': 2704, 'triangle_hits': 0, 'details': []}, '侧分 L · 轻丝': {'count': 3510, 'triangle_hits': 0, 'details': []}, '侧分 R · 丝': {'count': 13858, 'miss_count': 0, 'min_mm': 0.5245922757239896}, '侧分 R · 束': {'count': 2704, 'triangle_hits': 0, 'details': []}, '侧分 R · 轻丝': {'count': 3510, 'triangle_hits': 0, 'details': []}, '内层 L · 丝': {'count': 12432, 'miss_count': 0, 'min_mm': 0.5879552520937636}, '内层 L · 束': {'count': 7104, 'triangle_hits': 0, 'details': []}, '内层 R · 丝': {'count': 12432, 'miss_count': 0, 'min_mm': 0.5879226916931657}, '内层 R · 束': {'count': 7104, 'triangle_hits': 0, 'details': []}, '别耳 L · 丝': {'count': 38532, 'miss_count': 0, 'min_mm': 0.3167591731880748}, '别耳 L · 束': {'count': 5408, 'triangle_hits': 0, 'details': []}, '别耳 R · 丝': {'count': 38532, 'miss_count': 0, 'min_mm': 0.5564183411479462}, '别耳 R · 束': {'count': 5408, 'triangle_hits': 0, 'details': []}, '后发 L · 丝': {'count': 122544, 'miss_count': 0, 'min_mm': 1.9058132638747338}, '后发 L · 束': {'count': 14208, 'triangle_hits': 0, 'details': []}, '后发 R · 丝': {'count': 122544, 'miss_count': 0, 'min_mm': 1.088626915588975}, '后发 R · 束': {'count': 14208, 'triangle_hits': 0, 'details': []}, '月光 · 1 · 嵌金': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 1 · 底片': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 2 · 嵌金': {'count': 348, 'triangle_hits': 0, 'details': []}, '月光 · 2 · 底片': {'count': 348, 'triangle_hits': 0, 'details': []}, '耳鬓 L · 丝': {'count': 3536, 'miss_count': 0, 'min_mm': 0.5166374585883204}, '耳鬓 L · 束': {'count': 1664, 'triangle_hits': 0, 'details': []}, '耳鬓 L · 轻丝': {'count': 2210, 'triangle_hits': 0, 'details': []}, '耳鬓 R · 丝': {'count': 3536, 'miss_count': 0, 'min_mm': 0.51128699851688}, '耳鬓 R · 束': {'count': 1664, 'triangle_hits': 0, 'details': []}, '耳鬓 R · 轻丝': {'count': 2210, 'triangle_hits': 0, 'details': []}, '薄刘海 · 丝': {'count': 6240, 'miss_count': 0, 'min_mm': 0.5818870495204465}, '薄刘海 · 束': {'count': 2080, 'triangle_hits': 0, 'details': []}, '薄刘海 · 轻丝': {'count': 2600, 'triangle_hits': 0, 'details': []}}
+HAIR_VERIFICATION {'seed': 4127096, 'strand_count': {'内层 L · 丝': 336, '后发 L · 丝': 3312, '别耳 L · 丝': 1482, '侧分 L · 丝': 533, '耳鬓 L · 丝': 136, '内层 R · 丝': 336, '后发 R · 丝': 3312, '别耳 R · 丝': 1482, '侧分 R · 丝': 533, '耳鬓 R · 丝': 136, '薄刘海 · 丝': 240}, 'count': 11838, 'points': 388044, 'max_zero_microns': 0.11920928955078125, 'max_root_distance_microns': 0.13041140789482597, 'max_translated_microns': 11.505401134490837, 'max_reset_microns': 0.11920928955078125, 'single_edit_microns': 380.0000915527344, 'after_undo_microns': 0.11920928955078125}
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

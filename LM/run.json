@@ -1,0 +1,63 @@
+{
+  "title": "根据参考图生成鬼角色3D模型",
+  "clock": "UTC",
+  "format_version": 1,
+  "threads": [
+    {
+      "actor": "main",
+      "thread_id": "01a2c4e8-43e5-7111-bfaf-f60eebaa109b",
+      "turn_id": "01a2c4e8-491e-7e11-b3f8-1b6551d3dc0e",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "status": "completed",
+      "started_at": 1798599887,
+      "completed_at": 1798601776,
+      "events": 110,
+      "images": 13
+    },
+    {
+      "actor": "uniform",
+      "thread_id": "01a2c4e8-b1f2-7932-a9d0-b137443699c4",
+      "turn_id": "01a2c4e8-b232-7820-8812-c3fb08cf95c4",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "status": "completed",
+      "started_at": 1798599914,
+      "completed_at": 1798601297,
+      "events": 62,
+      "images": 6
+    },
+    {
+      "actor": "limbs",
+      "thread_id": "01a2c4e8-d7b1-75c0-8c81-99db2511c177",
+      "turn_id": "01a2c4e8-d7d4-7c90-944f-de55cf7594e6",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "status": "completed",
+      "started_at": 1798599923,
+      "completed_at": 1798600753,
+      "events": 53,
+      "images": 4
+    },
+    {
+      "actor": "hair",
+      "thread_id": "01a2c4e8-fe0b-75a3-aa98-d9931e2ea631",
+      "turn_id": "01a2c4e8-fe2d-7220-917e-7082e5e76033",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "status": "completed",
+      "started_at": 1798599933,
+      "completed_at": 1798600836,
+      "events": 52,
+      "images": 5
+    }
+  ],
+  "events": 277,
+  "counts": {
+    "UserMessage": 1,
+    "AgentMessage": 14,
+    "CommandExecution": 194,
+    "ImageView": 28,
+    "SubAgentActivity": 40
+  }
+}

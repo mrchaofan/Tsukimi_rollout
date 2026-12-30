@@ -1,0 +1,45 @@
+{
+  "status": "READY",
+  "usable": [
+    "angle",
+    "front",
+    "side"
+  ],
+  "targets": {
+    "angle": [
+      "chin",
+      "ear",
+      "eyes",
+      "nose"
+    ],
+    "front": [
+      "chin",
+      "ear",
+      "eyes",
+      "nose"
+    ],
+    "side": [
+      "chin",
+      "ear",
+      "eyes",
+      "nose"
+    ]
+  },
+  "coverage": {
+    "front": [
+      "front"
+    ],
+    "oblique": [
+      "angle"
+    ],
+    "profile": [
+      "side"
+    ]
+  },
+  "missing_angles": [],
+  "missing_parts": [],
+  "unresolved": {},
+  "holdouts": [],
+  "issues": [],
+  "copies": {}
+}

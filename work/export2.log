@@ -1,0 +1,199 @@
+00:00.374  blend            | Read blend: "/Users/mi/Desktop/MiMo_fuli/回眸.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+11:27:59 | INFO: Starting glTF 2.0 export
+11:27:59 | INFO: Extracting primitive: 01 · 面容 | 凝视
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 03 · 眉丝 L
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 03 · 眉丝 R
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 上睫 L
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 上睫 R
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 下睫 L
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 下睫 R
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 睫线0 L
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 睫线0 R
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 睫线1 L
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: 04 · 睫线1 R
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Sphere.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Sphere
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Sphere.002
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Apron • rolled leather.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Apron • rolled leather
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Apron • shadow cord.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Apron • shadow cord
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Backstay • piping.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Backstay • piping
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Hand • relaxed.001
+11:27:59 | INFO: Primitives created: 2
+11:27:59 | INFO: Extracting primitive: Hand • relaxed
+11:27:59 | INFO: Primitives created: 2
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 5.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 5.5
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 17.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 17.8
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 20.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • embossed line 20.8
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • grain block.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • grain block
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • tread.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Heel • tread
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Leg • patella & calf.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Leg • patella & calf
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • leather upper.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • leather upper
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • saddle.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • saddle
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • tongue.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Loafer • tongue
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Outsole • bevel.001
+11:27:59 | INFO: Primitives created: 1
+11:27:59 | INFO: Extracting primitive: Outsole • bevel
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Quarter • seam.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Quarter • seam
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Quarter • topline.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Quarter • topline
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Saddle • edge roll.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Saddle • edge roll
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Saddle • penny slot.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Saddle • penny slot
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Shoe • waxed thread.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Shoe • waxed thread
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Stocking • 48 ribs.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Stocking • 48 ribs
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Welt • layered.001
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: Welt • layered
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 上衣 · 斜纹呢
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 发根 · Crown parting
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 侧分 L · 束
+11:28:00 | INFO: Primitives created: 5
+11:28:00 | INFO: Extracting primitive: 侧分 L · 轻丝
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 侧分 R · 束
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 侧分 R · 轻丝
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 内层 L · 束
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 内层 R · 束
+11:28:00 | INFO: Primitives created: 5
+11:28:00 | INFO: Extracting primitive: 别耳 L · 束
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 别耳 R · 束
+11:28:00 | INFO: Primitives created: 5
+11:28:00 | INFO: Extracting primitive: 后发 L · 束
+11:28:00 | INFO: Primitives created: 5
+11:28:00 | INFO: Extracting primitive: 后发 R · 束
+11:28:00 | INFO: Primitives created: 5
+11:28:00 | INFO: Extracting primitive: 月光 · 1 · 嵌金
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 月光 · 1 · 底片
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 月光 · 2 · 嵌金
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 月光 · 2 · 底片
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 耳鬓 L · 束
+11:28:00 | INFO: Primitives created: 3
+11:28:00 | INFO: Extracting primitive: 耳鬓 L · 轻丝
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 耳鬓 R · 束
+11:28:00 | INFO: Primitives created: 3
+11:28:00 | INFO: Extracting primitive: 耳鬓 R · 轻丝
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 薄刘海 · 束
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 薄刘海 · 轻丝
+11:28:00 | INFO: Primitives created: 4
+11:28:00 | INFO: Extracting primitive: 月牙 · 金线绣
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 水手领 · 双道象牙织带
+11:28:00 | INFO: Primitives created: 2
+11:28:00 | INFO: Extracting primitive: 水手领 · 明缉线
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 泡袖 · 右
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 泡袖 · 左
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 百褶裙 · 二十道顺褶
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 袖口 · 右
+11:28:00 | INFO: Primitives created: 2
+11:28:00 | INFO: Extracting primitive: 袖口 · 左
+11:28:00 | INFO: Primitives created: 2
+11:28:00 | INFO: Extracting primitive: 袖口 · 缉线右
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 袖口 · 缉线左
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 裙里 · 暗衬
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领巾 · 卷结
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领巾 · 揽褶右
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领巾 · 揽褶左
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领巾 · 燕尾右
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领巾 · 燕尾左
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Extracting primitive: 领座 · 内衬
+11:28:00 | INFO: Primitives created: 1
+11:28:00 | INFO: Finished glTF 2.0 export in 1.1022441387176514 s
+
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

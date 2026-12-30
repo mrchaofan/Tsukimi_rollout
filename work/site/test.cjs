@@ -1,0 +1,27 @@
+const {chromium}=require('playwright-core'),path=require('path'),url=require('url')
+;(async()=>{
+ const browser=await chromium.launch({executablePath:require('os').homedir()+'/Library/Caches/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-mac-arm64/chrome-headless-shell',headless:true,args:['--allow-file-access-from-files','--enable-unsafe-swiftshader']})
+ try{
+ const page=await browser.newPage({viewport:{width:1280,height:860}})
+ page.setDefaultTimeout(30000)
+ page.on('console',m=>console.log('console',m.type(),m.text().slice(0,200)))
+ page.on('pageerror',m=>console.log('ERROR',m.message))
+ await page.goto(url.pathToFileURL(path.resolve('../../index.html')).href,{timeout:60000})
+ const snap=async(name,delay=900)=>{await page.waitForTimeout(delay);await page.screenshot({path:name+'.jpg',quality:92});console.log(name,await page.locator('#yaw').innerText(),await page.locator('#status').innerText())}
+ await page.locator('#status').waitFor({state:'hidden'})
+ await snap('first')
+ await page.locator('[data-view=face]').click()
+ await page.locator('#compare').click()
+ await snap('face',1400)
+ await page.locator('[data-angle="90"]').click()
+ await snap('side',1400)
+ await page.locator('#hair').click()
+ await page.locator('#brows').click()
+ await page.locator('[data-mode=clay]').click()
+ await snap('clay',900)
+ await page.setViewportSize({width:390,height:844});await page.locator('#reset').click()
+ await snap('mobile',1400)
+ await page.locator('#toggle').click()
+ await snap('panel',300)
+ }finally{await browser.close()}
+})().catch(e=>{console.log(e);process.exitCode=1})
